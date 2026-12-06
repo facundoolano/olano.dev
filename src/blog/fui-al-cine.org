@@ -1,0 +1,35 @@
+---
+title: El año en que fui al cine
+date: 2026-12-05T14:29:20-03:00
+layout: post
+lang: es
+tags: [cine]
+draft: true
+---
+#+OPTIONS: toc:nil num:nil
+#+LANGUAGE: es
+
+
+#+BEGIN_CENTER
+\lowast{} \lowast{} \lowast{}
+#+END_CENTER
+
+1. /You Can See Everything/
+2. /El agente secreto/ (/O Agente Secreto/)
+3. /The Drama/
+4. /Marty Supreme/
+5. /The Invite/
+6. /Behemoth!/
+7. /Wild Horse Nine/
+8. /Backrooms/
+9. /Terminator 2/
+10. /Tuner/
+11. /The Thing with Feathers/
+12. /Valor Sentimental/ (/Affeksjonsverdi/)
+13. /Revelation Day/
+14. /The Odyssey/
+15. /Teenage Sex and Death at Camp Miasma/
+16. /Father Mother Sister Brother/
+17. /La casa/
+18. /AKIRA/
+19. /Tierra de mi padre/ (/Vaterland/)
