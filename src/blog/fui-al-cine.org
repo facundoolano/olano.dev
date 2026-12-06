@@ -9,27 +9,39 @@ draft: true
 #+OPTIONS: toc:nil num:nil
 #+LANGUAGE: es
 
+En 2023 me entretuve escribiendo [[volvi-a-jugar][una retrospectiva]] de todo lo que había jugado en el año. Venía de un sabático con mucho tiempo libre y computadora nueva con la que rompí una suerte de sequía espiritual. En los años siguientes, salvo [[blue-prince][honrosas]] [[batlexp][excepciones]], me costó mantener ese nivel de conexión con los videojuegos.
+
+Pero el año pasado [[2025][un poco]], y sobre todo este, en cambio, recuperé el gusto por el cine, recuperé específicamente el hábito de desplazar mi cuerpo hasta la sala a presenciar películas en compañía de mis prójimos mascadores de pochoclo. No sé si tuve suerte o no venía prestando atención, pero me parece haber elegido un año especialmente bueno para ese movimiento, con buenas películas estrenando hasta dos o tres veces al mes.
+Y casi siempre a sala llena: lo que está muriendo no es el cine, es el capitalismo de mercado.
+
+Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la mañana cuando paso en bici por la puerta y me acuerdo de fijarme qué hay en cartelera, que sigue a la función con una hamburguesa en el paseo de enfrente y termina con una caminata de vuelta a Almagro. Sirva como recordatorio de por qué me gusta vivir en Buenos Aires.
 
 #+BEGIN_CENTER
 \lowast{} \lowast{} \lowast{}
 #+END_CENTER
 
-1. /You Can See Everything/
-2. /El agente secreto/ (/O Agente Secreto/)
-3. /The Drama/
-4. /Marty Supreme/
-5. /The Invite/
-6. /Behemoth!/
-7. /Wild Horse Nine/
-8. /Backrooms/
-9. /Terminator 2/
-10. /Tuner/
-11. /The Thing with Feathers/
-12. /Valor Sentimental/ (/Affeksjonsverdi/)
-13. /Revelation Day/
-14. /The Odyssey/
-15. /Teenage Sex and Death at Camp Miasma/
-16. /Father Mother Sister Brother/
-17. /La casa/
-18. /AKIRA/
-19. /Tierra de mi padre/ (/Vaterland/)
+1. *You Can See Everything*
+2. *El agente secreto*
+3. *Marty Supreme*
+4. *The Drama*
+5. *The Invite*
+6. *Behemoth!*
+7. *Ray Gunn*
+8. *Wild Horse Nine*
+9. *Backrooms*
+10. *Terminator 2*
+11. *Tuner*
+12. *The Thing with Feathers*
+13. *Primetime*
+14. *Valor Sentimental*
+15. *The Odyssey*
+16. *Disclosure Day*
+17. *Teenage Sex and Death at Camp Miasma*
+18. *Father Mother Sister Brother*
+19. *La casa*
+20. *AKIRA*
+21. *Tierra de mi padre*
+
+#+BEGIN_CENTER
+\lowast{} \lowast{} \lowast{}
+#+END_CENTER
