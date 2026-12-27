@@ -18,7 +18,7 @@ draft: true
 En 2023 me entretuve escribiendo [[volvi-a-jugar][una retrospectiva]] de todo lo que había jugado en el año. Venía de un sabático con mucho tiempo libre y computadora nueva con la que rompí una suerte de sequía espiritual. En los años siguientes, salvo [[blue-prince][honrosas]] [[batlexp][excepciones]], me costó mantener ese nivel de conexión con los videojuegos.
 
 Pero el año pasado [[2025][un poco]], y sobre todo este, en cambio, recuperé el gusto por el cine, recuperé específicamente el hábito de desplazar mi cuerpo hasta la sala a presenciar películas en compañía de mis prójimos mascadores de pochoclo. No sé si tuve suerte o no venía prestando atención, pero me parece haber elegido un año especialmente bueno para ese movimiento, con buenas películas estrenando hasta dos o tres veces al mes.
-Y casi siempre a sala llena: lo que está muriendo no es el cine, es el capitalismo de mercado.
+Y casi siempre a sala llena: lo que agoniza no es el cine, es el capitalismo de mercado.
 
 Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la mañana cuando paso en bici por la puerta y me acuerdo de fijarme qué hay en cartelera, que sigue a la función con una hamburguesa en el paseo de enfrente y termina con una caminata de vuelta a Almagro. Sirva como recordatorio de por qué me gusta vivir en Buenos Aires.
 
@@ -47,19 +47,19 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 <br/><br/>
 #+END_EXPORT
 
-18.​ *Father Mother Sister Brother*
+18.​ De Jim Jarmusch no vi mucho pero me gustaron /Broken Flowers/ y especialmente /Paterson/. /Father Mother Sister Brother/ está compuesta por tres historias separadas, linkeadas apenas por una frase y una imagen que no vienen a cuento. Empieza bien, con la historia en la que Tom Waits hace de padre chanta, y se va desinflando.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
 
-17.​ *Teenage Sex and Death at Camp Miasma*
+17.​ Probablemente yo no marque ninguno de los casilleros para tener una reacción hacia /Camp Miasma/: no curtí el cine de terror ochentoso (mucho menos el subgénero en cuestión, que creo pero no estoy seguro que sea /slasher/), no estoy a favor ni en contra de los giros woke en franquicias originalmente misóginas, no me interesa el mundillo de los directores nóveles y mi tolerancia al retro ochentoso [[stranger-things][se agotó]] hace un par de años. Así y todo la primera mitad de la película se me hizo entretenida, ignorando los paisajes tristemente computarizados que hacían de trasfondo. Little Death, el asesino franquicia, me cayó simpático, no así su historia origen en un trauma sexual inducido por sus padres. El bucle metaficcional del cierre me pareció confuso y la última media hora prescindible.
 
 #+BEGIN_EXPORT html
-<br/><br/>
-[TODO CAMP MIASMA]
-<br/><br/><br/>
+<div class="text-center">
+ <img src="{{site.config.static_root}}/img/fui-al-cine/miasma2.jpg" class="wide">
+</div>
 #+END_EXPORT
 
 16.​ *Disclosure Day*
