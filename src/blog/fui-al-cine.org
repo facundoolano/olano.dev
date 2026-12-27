@@ -95,9 +95,9 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 11.​ *Tuner*
 
 #+BEGIN_EXPORT html
-<br/><br/>
-[TODO TERMINATOR]
-<br/><br/><br/>
+<div class="text-center">
+ <img src="{{site.config.static_root}}/img/fui-al-cine/t2.jpg" class="wide">
+</div>
 #+END_EXPORT
 
 10.​ *Terminator 2*
@@ -109,9 +109,9 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 9.​ *Backrooms*
 
 #+BEGIN_EXPORT html
-<br/><br/>
-[TODO backrooms]
-<br/><br/><br/>
+<div class="text-center">
+ <img src="{{site.config.static_root}}/img/fui-al-cine/backrooms.jpg" class="wide">
+</div>
 #+END_EXPORT
 
 8.​ *Wild Horse Nine*
@@ -123,9 +123,9 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 7.​ *Ray Gunn*
 
 #+BEGIN_EXPORT html
-<br/><br/>
-[TODO ray gunn]
-<br/><br/><br/>
+<div class="text-center">
+ <img src="{{site.config.static_root}}/img/fui-al-cine/ray.jpg" class="wide">
+</div>
 #+END_EXPORT
 
 6.​ *Behemoth!*
