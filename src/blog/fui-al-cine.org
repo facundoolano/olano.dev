@@ -9,6 +9,12 @@ draft: true
 #+OPTIONS: toc:nil num:nil
 #+LANGUAGE: es
 
+#+BEGIN_EXPORT html
+<div class="text-center">
+ <img src="{{site.config.static_root}}/img/fui-al-cine/horse.jpg" class="wide">
+</div>
+#+END_EXPORT
+
 En 2023 me entretuve escribiendo [[volvi-a-jugar][una retrospectiva]] de todo lo que había jugado en el año. Venía de un sabático con mucho tiempo libre y computadora nueva con la que rompí una suerte de sequía espiritual. En los años siguientes, salvo [[blue-prince][honrosas]] [[batlexp][excepciones]], me costó mantener ese nivel de conexión con los videojuegos.
 
 Pero el año pasado [[2025][un poco]], y sobre todo este, en cambio, recuperé el gusto por el cine, recuperé específicamente el hábito de desplazar mi cuerpo hasta la sala a presenciar películas en compañía de mis prójimos mascadores de pochoclo. No sé si tuve suerte o no venía prestando atención, pero me parece haber elegido un año especialmente bueno para ese movimiento, con buenas películas estrenando hasta dos o tres veces al mes.
@@ -20,13 +26,16 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 \lowast{} \lowast{} \lowast{}
 #+END_CENTER
 
-21.​ *Tierra de mi padre*
+
+21.​ /Tierra de mi padre/ no es una mala película, ni siquiera es la peor película de esta lista, creo. Pero es una película en blanco y negro, en alemán, con franjas negras a los costados, sobre un tour de conferencias de Thomas Mann (al que leí poco y no me gustó), a los dos lados de la Alemania separada en la posguerra; una película sobre la relación de Mann con su hija y con su patria, que ya no se sabe dónde queda; una película que elegimos por descarte y fuimos a ver a la noche de un día agitado, que me durmió plácidamente en mi butaca.
 
 #+BEGIN_EXPORT html
-<br/><br/>
+<div class="text-center">
+ <img src="{{site.config.static_root}}/img/fui-al-cine/akira.jpg" class="wide">
+</div>
 #+END_EXPORT
 
-20.​ *AKIRA*
+20.​ De /AKIRA/ sé que en su tiempo era la película de animación más cara de la historia y, de la única vez que la había visto, me quedó la exuberancia de muchas de sus imágenes, la moto y las explosiones, edificios desintegrándose, autopistas cayendo en dominó, tripas desparramadas sobre el asfalto. En cuanto a la historia, la recordaba un poco caótica y difícil de seguir. Verla de nuevo, casi 20 años después, ahora en pantalla grande, no cambió la ecuación: visualmente impresionante, terminé pidiendo que termine, de una buena vez, ese mundo de estallar.
 
 #+BEGIN_EXPORT html
 <br/><br/>
@@ -98,6 +107,7 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 <br/><br/>
 #+END_EXPORT
 
+
 8.​ *Wild Horse Nine*
 
 #+BEGIN_EXPORT html
@@ -154,13 +164,12 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 #+END_CENTER
 
 
-*** TODO image akira
-*** TODO image camp miasma
+images
+
+*** TODO akira
+*** TODO camp miasma
 *** TODO terminator 2
 *** TODO feathers?
 *** TODO backrooms
-*** TODO wild horse
 *** TODO ray gunn
-*** TODO supreme
-*** TODO agente secreto
-*** TODO see everything
+*** TODO see everything ?
