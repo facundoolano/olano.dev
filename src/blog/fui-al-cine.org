@@ -15,21 +15,22 @@ draft: true
 </div>
 #+END_EXPORT
 
-En 2023 me entretuve escribiendo [[volvi-a-jugar][una retrospectiva]] de todo lo que había jugado en el año. Venía de un sabático con mucho tiempo libre y computadora nueva con la que rompí una suerte de sequía espiritual. En los años siguientes, salvo [[blue-prince][honrosas]] [[batlexp][excepciones]], me costó mantener ese nivel de conexión con los videojuegos.
+En 2023 me entretuve escribiendo [[volvi-a-jugar][una retrospectiva]] de todo lo que había jugado en el año. Venía de un sabático con mucho tiempo libre y computadora nueva en la que rompí una suerte de sequía espiritual. En los años siguientes, salvo [[blue-prince][honrosas]] [[batlexp][excepciones]], me costó mantener ese nivel de conexión con los videojuegos.
 
 Pero el año pasado [[2025][un poco]], y sobre todo este, en cambio, recuperé el gusto por el cine, recuperé específicamente el hábito de desplazar mi cuerpo hasta la sala a presenciar películas en compañía de mis prójimos mascadores de pochoclo. No sé si tuve suerte o no venía prestando atención, pero me parece haber elegido un año especialmente bueno para ese movimiento, con buenas películas estrenando hasta dos o tres veces al mes.
 Y casi siempre a sala llena: lo que agoniza no es el cine, es el capitalismo de mercado.
 
-Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la mañana cuando paso en bici por la puerta y me acuerdo de fijarme qué hay en cartelera, que sigue a la función con una hamburguesa en el paseo de enfrente y termina con una caminata de vuelta a Almagro. Sirva como recordatorio de por qué me gusta vivir en Buenos Aires.
+Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la mañana cuando paso en bici por la puerta y me acuerdo de fijarme qué hay en cartelera, que sigue a la función con una hamburguesa en el paseo de enfrente y termina en una caminata de regreso a Almagro. Valga como recordatorio de por qué me gusta vivir en Buenos Aires.
 
 #+BEGIN_CENTER
 \lowast{} \lowast{} \lowast{}
 #+END_CENTER
 
 
-21.​ /Tierra de mi padre/ no es una mala película, ni siquiera es la peor película de esta lista, creo. Pero es una película en blanco y negro, en alemán, con franjas negras a los costados, sobre un tour de conferencias de Thomas Mann (al que leí poco y no me gustó), a los dos lados de la Alemania separada en la posguerra; una película sobre la relación de Mann con su hija y con su patria, que ya no se sabe dónde queda; una película que elegimos por descarte y fuimos a ver a la noche de un día agitado, que me durmió plácidamente en mi butaca.
+21.​ /Tierra de mi padre/ no es una mala película, ni siquiera es la peor película de esta lista, creo. Pero es una película en blanco y negro, en alemán, con franjas negras a los costados, sobre un tour de conferencias de Thomas Mann (al que leí poco y no me gustó), a los dos lados de la Alemania dividida en la posguerra; una película sobre la relación de Mann con su hija y con su patria, que ya no se sabe dónde queda; una película que elegimos por descarte y fuimos a ver a la noche de un día agitado, que me durmió plácidamente en mi butaca.
 
 #+BEGIN_EXPORT html
+<br/>
 <div class="text-center">
  <img src="{{site.config.static_root}}/img/fui-al-cine/akira.jpg" class="wide">
 </div>
@@ -50,51 +51,57 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 18.​ De Jim Jarmusch no vi mucho pero me gustaron /Broken Flowers/ y especialmente /Paterson/. /Father Mother Sister Brother/ está compuesta por tres historias separadas, linkeadas apenas por una frase y una imagen que no vienen a cuento. Empieza bien, con Tom Waits haciendo de padre chanta de Adam Driver y la novia de Sheldon, después se va desinflando.
 
 #+BEGIN_EXPORT html
-<br/><br/>
-#+END_EXPORT
-
-
-17.​ Probablemente yo no marque ninguno de los casilleros para tener una reacción hacia /Camp Miasma/: no curtí el cine de terror ochentoso (mucho menos el subgénero en cuestión, que creo pero no estoy seguro que sea /slasher/), no estoy a favor ni en contra de los giros woke en franquicias originalmente misóginas, no me interesa el mundillo de los directores nóveles y mi tolerancia al retro ochentoso [[stranger-things][se agotó]] hace un par de años. Así y todo la primera mitad de la película se me hizo entretenida, ignorando los paisajes tristemente computarizados que hacían de trasfondo. Little Death, el asesino franquicia, me cayó simpático, no así su historia origen en un trauma sexual inducido por sus padres. El bucle metaficcional del cierre me pareció confuso y la última media hora prescindible.
-
-#+BEGIN_EXPORT html
+<br/>
 <div class="text-center">
  <img src="{{site.config.static_root}}/img/fui-al-cine/miasma2.jpg" class="wide">
 </div>
 #+END_EXPORT
 
-16.​ Yo quería que me gustara, señor Espilbergo, su última película, pero no pudo ser. Yo quería, pero una revelación sobre la existencia de vida alienígena, la evidencia de su ocultamiento, en 2026, es risible. Tema que nunca me movió demasiado, zanjado por lo demás en el '95 por un Dr. Gelblung, a esta altura de mi vida y del capitalismo, pasa evanescente como un tuit en una catarata de doomscrolls. La pulposa Emily Blunt nos pide que que escuchemos, pero atención es lo que menos hay. Me dirán que Spielberg vuelve a su tema fetiche para hacer un comentario sobre nuestros tiempos; les diré que para llegar al subtexto hay que atravesar el texto, y que a este texto le sobran 30 páginas y un protagonista. Yo quería, pero no pudo ser. Mejor volver a /Encuentros Cercanos/ y /E.T./
+
+17.​ Probablemente yo no marque ninguno de los casilleros para tener una reacción hacia /Camp Miasma/: no curtí el cine de terror ochentoso (mucho menos el subgénero en cuestión, que creo pero no estoy seguro que sea /slasher/), no estoy a favor ni en contra de los giros woke en franquicias originalmente misóginas, no me interesa el mundillo de los directores nóveles y mi tolerancia al retro ochentoso [[stranger-things][se agotó]] hace un par de años. Así y todo la primera mitad de la película se me hizo entretenida, ignorando los paisajes tristemente computarizados que hacían de trasfondo. Little Death, el asesino franquicia, me cayó simpático, no así su historia origen. El bucle metaficcional del cierre me pareció confuso y la última media hora prescindible.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-15.​ *The Odyssey*
+16.​ Yo quería que me gustara, señor Espilbergo, su última película, pero no pudo ser. Yo quería, pero una revelación sobre la existencia de vida alienígena, la evidencia de su ocultamiento, en 2026, es risible. Tema que nunca me movió demasiado, zanjado por lo demás en el '95 por un Dr. Gelblung, a esta altura de mi vida y del capitalismo, pasa evanescente como un tuit en una catarata de doomscrolls. La pulposa Emily Blunt nos pide que que escuchemos, pero atención es lo que menos hay. Me dirán que Spielberg vuelve a su tema fetiche para hacer un comentario sobre nuestros tiempos; les diré que para llegar al subtexto hay que atravesar el texto, y que a este le sobran 50 páginas y un protagonista. Yo quería, pero no pudo ser. Mejor volver a /Encuentros Cercanos/ y /E.T./
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-14.​ *Valor Sentimental*
+15.​ /La Odisea/ estuvo bien pero no es para mí. Tenía una idea confusa sobre el argumento, de lector pero que nunca leyó /La Odisea/. Y Nolan me aburre en líneas generales. Para ser una aventura épica me pareció muy condensada, muy gris, casi claustrofóbica. Quizás me hubiera venido mejor una /Odisea/ de Peter Jackson o una de Ridley Scott. O quedarme viendo /La Comunidad del Anillo/.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-13.​ *Primetime*
+14.​ /Primetime/ es una de las últimas que vi y quizás haya sido one-too-many películas de Robert Pattinson en el año o one-too-many películas indie de A24 con franjas negras a los costados o one-too-many recordatorios de cúan rota está la sociedad yanqui. Pero no estuvo mal.
+
+#+BEGIN_EXPORT html
+<br/>
+<div class="text-center">
+ <img src="{{site.config.static_root}}/img/fui-al-cine/sentimental.jpg" class="wide">
+</div>
+#+END_EXPORT
+
+
+15.​ /Valor Sentimental/ puede haber sido mi primer película del año. La fuimos a ver al Lorca, donde todo es tan genuinamente viejo que las entradas se compran por mostrador, así que no tengo registro de la fecha. En el Lorca, además, la sala está inclinada al revés, subiendo hacia la adelante, así que un jirafón te puede tapar la pantalla. Si vas al primer piso, una de cada tres butacas están rotas y los fines de semana los músicos de la peatonal se cuelan en la banda sonora: ¿qué hace /Seguir viviendo sin tu amor/ en una de Noruega? En fin, el Lorca lo dejamos para emergencias. De la película en un principio creí que la protagonista iba a ser la casa ---una casona tan noble y vieja como el cine Lorca, aunque mejor mantenida, depositaria del mentado valor sentimental---, pero después encaró para otro lado. Me gustó, pero me gustó menos que /La peor persona del mundo/.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-12.​ *The Thing with Feathers*
+12.​ /The Thing with Feathers/. Si vas a hacer otra peli sobre un padre duelando a su mujer, por lo menos metele un cuervo gigante. Me gustó cómo está representado el oficio de ilustrador del protagonista; me gustó que el cuervo, más que un monstruo fantástico, se percibe como un fisura disfrazado. Una /Metamorfosis/ guionada por Levrero.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-11.​ *Tuner*
+11.​ A /Tuner/ hoy mi cerebro la cataloga como el "Lado B" de /Behemoth!/, lo que resulta inconveniente porque aparece primero en esta lista y también inverosímil porque se estrenó (y yo la vi) antes. Digo Lado B porque visitamos el mismo mundo de los músicos profesionales pero desde la orilla, desde el lado de un afinador que los mira desde afuera. El protagonista es un genio trágico que recibe a la vez un don y la imposibilidad de ejercerlo, algo así como Borges cuando se queda ciego. Después la película se va por una deriva de crimen y violencia que no sé si le hace justicia a lo construido en la primera mitad pero que alcanza para  aterrizarla sin turbulencias.
 
 #+BEGIN_EXPORT html
+<br/>
 <div class="text-center">
  <img src="{{site.config.static_root}}/img/fui-al-cine/t2.jpg" class="wide">
 </div>
@@ -112,6 +119,7 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 <div class="text-center">
  <img src="{{site.config.static_root}}/img/fui-al-cine/backrooms.jpg" class="wide">
 </div>
+<br/>
 #+END_EXPORT
 
 8.​ *Wild Horse Nine*
@@ -126,6 +134,7 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 <div class="text-center">
  <img src="{{site.config.static_root}}/img/fui-al-cine/ray.jpg" class="wide">
 </div>
+<br/>
 #+END_EXPORT
 
 6.​ *Behemoth!*
@@ -149,6 +158,7 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 3.​ *Marty Supreme*
 
 #+BEGIN_EXPORT html
+<br/>
 <div class="text-center" style="width: 100%; aspect-ratio: 2.9 / 1; overflow: hidden;">
  <img src="{{site.config.static_root}}/img/fui-al-cine/agente3.jpg" class="wide">
 </div>
