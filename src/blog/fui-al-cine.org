@@ -20,28 +20,147 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 \lowast{} \lowast{} \lowast{}
 #+END_CENTER
 
-1. *You Can See Everything*
-2. *El agente secreto*
-3. *Marty Supreme*
-4. *The Drama*
-5. *The Invite*
-6. *Behemoth!*
-7. *Ray Gunn*
-8. *Wild Horse Nine*
-9. *Backrooms*
-10. *Terminator 2*
-11. *Tuner*
-12. *The Thing with Feathers*
-13. *Primetime*
-14. *Valor Sentimental*
-15. *The Odyssey*
-16. *Disclosure Day*
-17. *Teenage Sex and Death at Camp Miasma*
-18. *Father Mother Sister Brother*
-19. *La casa*
-20. *AKIRA*
-21. *Tierra de mi padre*
+21.​ *Tierra de mi padre*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+20.​ *AKIRA*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+19.​ *La casa*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+18.​ *Father Mother Sister Brother*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+17.​ *Teenage Sex and Death at Camp Miasma*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+16.​ *Disclosure Day*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+15.​ *The Odyssey*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+14.​ *Valor Sentimental*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+13.​ *Primetime*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+12.​ *The Thing with Feathers*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+11.​ *Tuner*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+10.​ *Terminator 2*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+9.​ *Backrooms*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+8.​ *Wild Horse Nine*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+7.​ *Ray Gunn*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+6.​ *Behemoth!*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+5.​ *The Invite*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+4.​ *The Drama*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+3.​ *Marty Supreme*
+
+#+BEGIN_EXPORT html
+<div class="text-center" style="width: 100%; aspect-ratio: 2.9 / 1; overflow: hidden;">
+ <img src="{{site.config.static_root}}/img/fui-al-cine/agente3.jpg" class="wide">
+</div>
+#+END_EXPORT
+
+2.​ *El agente secreto*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
+1.​ *You Can See Everything*
+
+#+BEGIN_EXPORT html
+<br/><br/>
+#+END_EXPORT
+
 
 #+BEGIN_CENTER
 \lowast{} \lowast{} \lowast{}
 #+END_CENTER
+
+
+*** TODO image akira
+*** TODO image camp miasma
+*** TODO terminator 2
+*** TODO feathers?
+*** TODO backrooms
+*** TODO wild horse
+*** TODO ray gunn
+*** TODO supreme
+*** TODO agente secreto
+*** TODO see everything
