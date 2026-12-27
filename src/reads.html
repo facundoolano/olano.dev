@@ -73,7 +73,9 @@ This is a dump from my Goodreads account feed, generated with <a href="https://g
         {% if book.rating %}
         <span>{% for i in (1..book.rating) %}⭐{% endfor %}</span>
         {% endif %}
-    </small></li>
+      </small>
+      {% if book.post %}<small><a href="/blog/{{book.post}}">[review]</a></small>{% endif %}
+    </li>
     {% endfor %}
 </ol>
 {% endunless %}
