@@ -53,10 +53,13 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 <br/><br/>
 #+END_EXPORT
 
+
 17.​ *Teenage Sex and Death at Camp Miasma*
 
 #+BEGIN_EXPORT html
 <br/><br/>
+[TODO CAMP MIASMA]
+<br/><br/><br/>
 #+END_EXPORT
 
 16.​ *Disclosure Day*
@@ -93,6 +96,8 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 
 #+BEGIN_EXPORT html
 <br/><br/>
+[TODO TERMINATOR]
+<br/><br/><br/>
 #+END_EXPORT
 
 10.​ *Terminator 2*
@@ -105,8 +110,9 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 
 #+BEGIN_EXPORT html
 <br/><br/>
+[TODO backrooms]
+<br/><br/><br/>
 #+END_EXPORT
-
 
 8.​ *Wild Horse Nine*
 
@@ -118,6 +124,8 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 
 #+BEGIN_EXPORT html
 <br/><br/>
+[TODO ray gunn]
+<br/><br/><br/>
 #+END_EXPORT
 
 6.​ *Behemoth!*
@@ -157,19 +165,3 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
-
-
-#+BEGIN_CENTER
-\lowast{} \lowast{} \lowast{}
-#+END_CENTER
-
-
-images
-
-*** TODO akira
-*** TODO camp miasma
-*** TODO terminator 2
-*** TODO feathers?
-*** TODO backrooms
-*** TODO ray gunn
-*** TODO see everything ?
