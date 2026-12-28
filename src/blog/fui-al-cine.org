@@ -5,6 +5,7 @@ layout: post
 lang: es
 tags: [cine]
 draft: true
+excerpt: Mis películas del año.
 ---
 #+OPTIONS: toc:nil num:nil
 #+LANGUAGE: es
@@ -107,13 +108,13 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 </div>
 #+END_EXPORT
 
-10.​ *Terminator 2*
+10.​ A partes iguales película de acción, demo de [[la-rebelion-de-las-maquinas][Industrial Light & Magic]] y campaña publicitaria para Schwarzenegger, /Terminator 2/ es una experiencia que merece ser vivida en el cine. Hacía mucho que no la veía y me di cuenta de que la primera hora ---desde que Arnold se materializa en bolas hasta que él y John corren la tapa polvorienta del búnker--- tapiza muchos de los paisajes de mi imaginación. Hay algo de la esencia de los '90 en esta película. Y hay algo que resuena, todavía, en 2026.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-9.​ *Backrooms*
+9.​ Una de las ventajas de mi distanciamiento de las redes sociales es que estoy suficientemente conectado para enterarme de que una película existe y puede llegar a interesarme sin hacerme una idea concreta de qué esperar hasta que le doy play. Un caso extremo de esto fue el de /Backrooms/: no solo me pasaron desapercibidos el hype anticipatorio y el estreno (la vi meses después en casa) sino que ni tenía idea de los cortos del director ni del /creepypasta/ que originó el concepto. La estética me absorbió inmediatamente: primera persona de videojuego, personajes sonámbulos cruzando corredores anónimos, unos no-lugares salidos del sueño de David Lynch. Más allá del atractivo visual, algo no encajaba en el argumento; la clave está en el texto original, que leí después: /If you’re not careful and you noclip out of reality in the wrong areas you’ll end up in the Backrooms.../. Ese modesto párrafo me resulta a la vez poético y atroz, cargado de un potencial que se expande en muchas direcciones ---apenas una de las cuales es la película /Backrooms/. Hay algo fuera de lugar (pun intended) en esos personajes tratando de explicarse el mecanismo interno de un espacio imposible, en ese grupo de pseudocientíficos tratando de analizarlo y contenerlo, en esa pulsión estúpida por entender: el territorio de las pesadillas no será colonizado.
 
 #+BEGIN_EXPORT html
 <div class="text-center">
@@ -159,7 +160,7 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 
 #+BEGIN_EXPORT html
 <br/>
-<div class="text-center" style="width: 100%; aspect-ratio: 2.9 / 1; overflow: hidden;">
+<div class="text-center">
  <img src="{{site.config.static_root}}/img/fui-al-cine/agente3.jpg" class="wide">
 </div>
 #+END_EXPORT
