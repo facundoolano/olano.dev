@@ -18,7 +18,7 @@ excerpt: Mis películas del año.
 
 En 2023 me entretuve escribiendo [[volvi-a-jugar][una retrospectiva]] de todo lo que había jugado en el año. Venía de un sabático con mucho tiempo libre y computadora nueva en la que rompí una suerte de sequía espiritual. En los años siguientes, salvo [[blue-prince][honrosas]] [[batlexp][excepciones]], me costó mantener ese nivel de conexión con los videojuegos.
 
-Pero el año pasado [[2025][un poco]], y sobre todo este, en cambio, recuperé el gusto por el cine, recuperé específicamente el hábito de desplazar mi cuerpo hasta la sala a presenciar películas en compañía de mis prójimos mascadores de pochoclo. No sé si tuve suerte o no venía prestando atención, pero me parece haber elegido un año especialmente bueno para ese movimiento, con buenas películas estrenando hasta dos o tres veces al mes.
+Pero el año pasado [[2025][un poco]], y sobre todo este, en cambio, recuperé el gusto por el cine, recuperé específicamente el hábito de desplazar mi cuerpo hasta la sala a presenciar películas en compañía de mis prójimos mascadores de pochoclo. No sé si tuve suerte o no venía prestando atención, pero me parece haber elegido un año excepcional para ese movimiento, con buenas películas estrenando hasta dos o tres veces al mes.
 Y casi siempre a sala llena: lo que agoniza no es el cine, es el capitalismo de mercado.
 
 Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la mañana cuando paso en bici por la puerta y me acuerdo de fijarme qué hay en cartelera, que sigue a la función con una hamburguesa en el paseo de enfrente y termina en una caminata de regreso a Almagro. Valga como recordatorio de por qué me gusta vivir en Buenos Aires.
@@ -138,25 +138,25 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 <br/>
 #+END_EXPORT
 
-6.​ *Behemoth!*
+6.​ /Behemoth!/ comparte, con /The Invite/ y /White Horse Nine/, el raro mérito de que la conocí (y decidí ir a verla) por haber visto el tráiler a la espera de otra película. Raro mérito porque no es común, en 2026, enterarnos de algo en el cine antes de que en internet; y raro, también, para mí, porque es más probable que en 2026 un trálier me persuada de evitar una película que de ir a verla. Tal el caso de /Digger/ y /Paper Tiger/. El tráiler de /Behemoth!/ tenía la peculiaridad de mostrar una larga secuencia sin diálogos sobre un fondo de música dramática ---lo suficiente para saber que Pedro Pascal hace de músico y que le pasan cosas, sin explicar exactamente cuáles. Ya en la película nos enteramos de que Pascal hace de violonchelista y que trabaja grabando música cinematográfica. Lo mejor es cómo nos acerca a ese mundillo y la mejor manera en que lo hace es intercalando escenas de acción con escenas de grabación de música incidental ---es decir: vemos a Pedrito en apuros con música dramática, a la vez que a Pedrito y orquesta interpretando esa misma música dramática. La historia es un revuelto cronológico difícil de seguir, salvo que vayamos contándole las canas de la barba al protagonista, pero lo mismo funciona, como funcionaba el tráiler, porque el compás y el ritmo y la melodía son impecables, hasta la última nota.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-5.​ *The Invite*
+5.​ A /The Invite/ fui esperando una comedia dramática con buen reparto ---Seth Rogen siempre me cayó simpático y a Olivia Wilde la seguimos desde Cemento (el Cemento de Olivia Wilde fue /The O.C./). Lo que encontré fue una comedia que me hizo reír más de lo normal, que era menos comedia que drama, un drama que me tocó más fibras de las que hubiese querido, con actuaciones más convincentes de las que les recuerdo a sus actores protagónicos. Mucho después escuché a Seba de Caro decir que esta es una obra maestra del manejo de la locación, por la versatilidad con la que se mueve en un espacio cerrado ---algo sobre lo que yo no podría opinar, pues soy de Boca, pero que elijo creer porque, hasta que lo escuché, ni había reparado en el hecho de que toda la película transcurre adentro de ese departamento. Compárese con el tufo a encierro que despide la vasta /Odisea/.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-4.​ *The Drama*
+4.​ /The Drama/ es otra película a la que entré dichosamente flojo de papeles, sabiéndola una romcom con la piba de /Euphoria/ y el flaco de /Crepúsculo/ ---a una altura del año en que no me había terminado de anoticiar de que Robert Pattinson es aparentemente el nuevo DiCaprio. Encontré, en cambio, una especie de comedia negra que hace equilibrio entre el absurdo y la incorrección política, un argumento con ecos del casamiento de /Relatos Salvajes/. Me encontré, en fin, riéndome a carcajadas. Nunca pedí nada más que eso.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-3.​ *Marty Supreme*
+3.​ /Marty Supreme/ hereda el ritmo frenético de /Uncut Gems/, del mismo director, pero, quizás por la temática deportiva o por la locación ---antes una minúscula joyería, ahora toda la ciudad y hasta el mundo--- o por su protagonista ---igualmente enfermo que el de /Uncut Gems/ pero cuya enfermedad son la arrogancia y el narcisismo en vez del juego---, se explica que el conjunto sea estimulante antes que opresivo. Un frenesí que me obliga a emparentarla también con /One Battle After Another/, apenas unos meses anterior, y a preguntarme si acaso esa superposición de trompadas a la mandíbula que las caracteriza no será la última forma que nos queda para contar, y que nos cuenten, una historia.
 
 #+BEGIN_EXPORT html
 <br/>
