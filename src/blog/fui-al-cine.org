@@ -1,5 +1,5 @@
 ---
-title: El año en que fui al cine
+title: Mi año en el cine
 date: 2026-12-05T14:29:20-03:00
 layout: post
 lang: es
@@ -16,7 +16,7 @@ excerpt: Mis películas del año.
 </div>
 #+END_EXPORT
 
-En 2023 me entretuve escribiendo [[volvi-a-jugar][una retrospectiva]] de todo lo que había jugado en el año. Venía de un sabático con mucho tiempo libre y computadora nueva en la que rompí una suerte de sequía espiritual. En los años siguientes, salvo [[blue-prince][honrosas]] [[batlexp][excepciones]], me costó mantener ese nivel de conexión con los videojuegos.
+En 2023 me entretuve escribiendo [[volvi-a-jugar][una retrospectiva]] de todo lo que había jugado en el año. Venía de un sabático con mucho tiempo libre y computadora nueva en la que rompí una suerte de sequía espiritual. En los años siguientes, salvo [[blue-prince][honrosas]] [[batlexp][excepciones]], me costó mantener ese grado de conexión con los videojuegos.
 
 Pero el año pasado [[2025][un poco]], y sobre todo este, en cambio, recuperé el gusto por el cine, recuperé específicamente el hábito de desplazar mi cuerpo hasta la sala a presenciar películas en compañía de mis prójimos mascadores de pochoclo. No sé si tuve suerte o no venía prestando atención, pero me parece haber elegido un año excepcional para ese movimiento, con buenas películas estrenando hasta dos o tres veces al mes.
 Y casi siempre a sala llena: lo que agoniza no es el cine, es el capitalismo de mercado.
@@ -28,7 +28,7 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 #+END_CENTER
 
 
-21.​ /Tierra de mi padre/ no es una mala película, ni siquiera es la peor película de esta lista, creo. Pero es una película en blanco y negro, en alemán, con franjas negras a los costados, sobre un tour de conferencias de Thomas Mann (al que leí poco y no me gustó), a los dos lados de la Alemania dividida en la posguerra; una película sobre la relación de Mann con su hija y con su patria, que ya no se sabe dónde queda; una película que elegimos por descarte y fuimos a ver a la noche de un día agitado, que me durmió plácidamente en mi butaca.
+21.​ /Tierra de mi padre/ no es una mala película, ni siquiera es la peor película de esta lista, creo. Pero es una película en blanco y negro, en alemán, con franjas negras a los costados, sobre un tour de conferencias de Thomas Mann (al que leí poco y no me gustó), a los dos lados de la Alemania dividida de posguerra; una película sobre la relación de Mann con su hija y con su patria, que ya no se sabe dónde queda; una película que elegimos por descarte, que fuimos a ver por la noche de un día agitado, que plácidamente me puso a dormir en mi butaca.
 
 #+BEGIN_EXPORT html
 <br/>
@@ -37,19 +37,19 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 </div>
 #+END_EXPORT
 
-20.​ De /AKIRA/ sé que en su tiempo era la película de animación más cara de la historia y, de la única vez que la había visto, me quedó la exuberancia de muchas de sus imágenes, la moto y las explosiones, edificios desintegrándose, autopistas cayendo en dominó, tripas desparramadas sobre el asfalto. En cuanto a la historia, la recordaba un poco caótica y difícil de seguir. Verla de nuevo, casi 20 años después, ahora en pantalla grande, no cambió la ecuación: visualmente impresionante, terminé pidiendo que termine, de una buena vez, ese mundo de estallar.
+20.​ De /AKIRA/ sé que en su tiempo fue la película de animación más cara de la historia y, de la única vez que la había visto, me quedó la exuberancia de muchas de sus imágenes, la moto y las explosiones, edificios desintegrándose, autopistas cayendo en dominó, tripas desparramadas sobre el asfalto. En cuanto a la historia, la recordaba un poco caótica y difícil de seguir. Verla de nuevo, casi 20 años después, ahora en pantalla grande, no cambió la ecuación: visualmente impresionante, terminé pidiendo que termine, de una buena vez, ese mundo de estallar.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-19.​ De /La casa/ me pareció que le faltaron dos golpes de horno ---o, si se quiere, una segunda fritura en aceite más caliente. Empezando por el título, elegido con aparente paja. Diego Peretti es un contador veterano caído en desgracia, de esos profesionales que recurren en la ficción nacional; César 'lo bueno funciona, Juan' Troncoso, un fixer inverosímil que le hace una oferta turbia que sale bien y una segunda oferta más turbia que los mete a los dos en un embrollo. La situación y los diálogos por momentos rozan el absurdo; un cierto leitmotiv sobre un sánguche de milanesa recorre la película y casi la redime. Así le hubieran puesto: /El sánguche de mila/.
+19.​ De /La casa/ me pareció que le faltaron dos golpes de horno ---o, si se quiere, una segunda fritura en aceite más caliente. Empezando por el título, elegido con evidente paja. Diego Peretti es un contador veterano caído en desgracia, de esos profesionales que recurren en la ficción nacional; César 'lo bueno funciona, Juan' Troncoso, un fixer inverosímil que le hace una oferta turbia que sale bien y una segunda oferta más turbia que los mete a los dos en un embrollo. La situación y los diálogos por momentos rozan el absurdo; un cierto leitmotiv sobre un sánguche de milanesa recorre la película y casi la redime. Así le hubieran puesto: /El sánguche de mila/.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-18.​ De Jim Jarmusch no vi mucho pero me gustaron /Broken Flowers/ y especialmente /Paterson/. /Father Mother Sister Brother/ está compuesta por tres historias separadas, linkeadas apenas por una frase y una imagen que no vienen a cuento. Empieza bien, con Tom Waits haciendo de padre chanta de Adam Driver y la novia de Sheldon, después se va desinflando.
+18.​ De Jim Jarmusch no vi mucho pero me gustaron /Broken Flowers/ y especialmente /Paterson/. /Father Mother Sister Brother/ está compuesta por tres historias separadas, linkeadas apenas por una frase y una imagen que no vienen a cuento. Empieza bien, con Tom Waits haciendo de padre chanta de Adam Driver y la novia de Sheldon. Después se va desinflando.
 
 #+BEGIN_EXPORT html
 <br/>
@@ -59,25 +59,25 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 #+END_EXPORT
 
 
-17.​ Probablemente yo no marque ninguno de los casilleros para tener una reacción hacia /Camp Miasma/: no curtí el cine de terror ochentoso (mucho menos el subgénero en cuestión, que creo pero no estoy seguro que sea /slasher/), no estoy a favor ni en contra de los giros woke en franquicias originalmente misóginas, no me interesa el mundillo de los directores nóveles y mi tolerancia al retro ochentoso [[stranger-things][se agotó]] hace un par de años. Así y todo la primera mitad de la película se me hizo entretenida, ignorando los paisajes tristemente computarizados que hacían de trasfondo. Little Death, el asesino franquicia, me cayó simpático, no así su historia origen. El bucle metaficcional del cierre me pareció confuso y la última media hora prescindible.
+17.​ Probablemente yo no marque ninguno de los casilleros para tener una reacción hacia /Camp Miasma/: no curtí el cine de terror ochentoso (mucho menos el subgénero en cuestión, que creo pero no estoy seguro que es /slasher/), no estoy a favor ni en contra de los giros woke en franquicias originalmente misóginas, no me interesa el mundillo de los directores nóveles y mi tolerancia al retro ochentoso [[stranger-things][se agotó]] hace un par de años. Así y todo la primera mitad de la película se me hizo entretenida, ignorando los paisajes tristemente computarizados que hacían de trasfondo. Little Death, el asesino franquicia, me cayó simpático, no así su historia origen. El bucle metaficcional del cierre me pareció confuso y la última media hora excesiva.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-16.​ Yo quería que me gustara, señor Espilbergo, su última película, pero no pudo ser. Yo quería, pero una revelación sobre la existencia de vida alienígena, la evidencia de su ocultamiento, en 2026, es risible. Tema que nunca me movió demasiado, zanjado por lo demás en el '95 por un Dr. Gelblung, a esta altura de mi vida y del capitalismo, pasa evanescente como un tuit en una catarata de doomscrolls. La pulposa Emily Blunt nos pide que que escuchemos, pero atención es lo que menos hay. Me dirán que Spielberg vuelve a su tema fetiche para hacer un comentario sobre nuestros tiempos; les diré que para llegar al subtexto hay que atravesar el texto, y que a este le sobran 50 páginas y un protagonista. Yo quería, pero no pudo ser. Mejor volver a /Encuentros Cercanos/ y /E.T./
+16.​ Yo quería que me gustara, señor Espilbergo, su última película, pero no pudo ser. Yo quería, pero una revelación sobre la existencia de vida alienígena, la evidencia de su ocultamiento, en 2026, es risible. Tema que nunca me movió demasiado, zanjado por lo demás en el '95 por un Dr. Gelblung, a esta altura de mi vida y del capitalismo flota evanescente como un tuit. La pulposa Emily Blunt nos pide que que escuchemos, pero atención es lo que menos hay. Me dirán que Spielberg vuelve a su tema fetiche para hacer un comentario sobre nuestros tiempos; les diré que para llegar al subtexto hay que atravesar el texto, y que a este le sobran 50 páginas y un protagonista. Yo quería, pero no pudo ser. Mejor volver a /Encuentros Cercanos/ y a /E.T./
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-15.​ /La Odisea/ estuvo bien pero no es para mí. Tenía una idea confusa sobre el argumento, de lector pero que nunca leyó /La Odisea/. Y Nolan me aburre en líneas generales. Para ser una aventura épica me pareció muy condensada, muy gris, casi claustrofóbica. Quizás me hubiera venido mejor una /Odisea/ de Peter Jackson o una de Ridley Scott. O quedarme viendo /La Comunidad del Anillo/.
+15.​ /La Odisea/ estuvo bien pero no es para mí. Tenía una idea confusa sobre el argumento, de lector pero que nunca leyó /La Odisea/. Y Nolan me aburre en líneas generales. Para ser una aventura épica me pareció muy condensada, muy gris, casi claustrofóbica. Quizás me hubiera venido mejor una /Odisea/ de Peter Jackson o una de Ridley Scott. O quedarme en casa viendo /La Comunidad del Anillo/.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-14.​ /Primetime/ es una de las últimas que vi y quizás haya sido one-too-many películas de Robert Pattinson en el año o one-too-many películas indie de A24 con franjas negras a los costados o one-too-many recordatorios de cúan rota está la sociedad yanqui. Pero no estuvo mal.
+14.​ /Primetime/ es una de las últimas que vi y puede haber sido one-too-many películas de Robert Pattinson en el año o one-too-many películas indie de A24 con franjas negras a los costados o one-too-many recordatorios de cúan rota está la sociedad yanqui. Pero no estuvo mal.
 
 #+BEGIN_EXPORT html
 <br/>
@@ -87,19 +87,19 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 #+END_EXPORT
 
 
-15.​ /Valor Sentimental/ puede haber sido mi primer película del año. La fuimos a ver al Lorca, donde todo es tan genuinamente viejo que las entradas se compran por mostrador, así que no tengo registro de la fecha. En el Lorca, además, la sala está inclinada al revés, subiendo hacia la adelante, así que un jirafón te puede tapar la pantalla. Si vas al primer piso, una de cada tres butacas están rotas y los fines de semana los músicos de la peatonal se cuelan en la banda sonora: ¿qué hace /Seguir viviendo sin tu amor/ en una de Noruega? En fin, el Lorca lo dejamos para emergencias. De la película en un principio creí que la protagonista iba a ser la casa ---una casona tan noble y vieja como el cine Lorca, aunque mejor mantenida, depositaria del mentado valor sentimental---, pero después encaró para otro lado. Me gustó, pero me gustó menos que /La peor persona del mundo/.
+15.​ /Valor Sentimental/ fue de las primeras del año. La fuimos a ver al Lorca, donde todo es tan genuinamente viejo que las entradas se compran por mostrador, así que no guardo registro de la fecha. En el Lorca, además, la sala está inclinada al revés, subiendo hacia la adelante, así que un jirafón te puede tapar la pantalla. Si vas al primer piso, una de cada tres butacas está rota y los fines de semana los músicos de la peatonal se cuelan en la banda sonora: ¿ /Seguir viviendo sin tu amor/ en una de Noruega? En fin, al Lorca lo dejamos para emergencias. De la película en un principio creí que la protagonista iba a ser la casa ---una casona tan noble y vieja como el cine Lorca, aunque mejor mantenida, depositaria del mentado valor sentimental---, pero después encaró para otro lado. Me gustó, pero me gustó menos que /La peor persona del mundo/.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-12.​ /The Thing with Feathers/. Si vas a hacer otra peli sobre un padre duelando a su mujer, por lo menos metele un cuervo gigante. Me gustó cómo está representado el oficio de ilustrador del protagonista; me gustó que el cuervo, más que un monstruo fantástico, se percibe como un fisura disfrazado. Una /Metamorfosis/ guionada por Levrero.
+12.​ /The Thing with Feathers/. Si vas a hacer otra peli sobre un padre duelando a su mujer, por lo menos metele un cuervo gigante. Me gustó cómo está representado el oficio de ilustrador del protagonista; me gustó que el cuervo, más que monstruo fantástico, se percibe como un fisura con disfraz. Una /Metamorfosis/ con guión de Mario Levrero.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-11.​ A /Tuner/ hoy mi cerebro la cataloga como el "Lado B" de /Behemoth!/, lo que resulta inconveniente porque aparece primero en esta lista y también inverosímil porque se estrenó (y yo la vi) antes. Digo Lado B porque visitamos el mismo mundo de los músicos profesionales pero desde la orilla, desde el lado de un afinador que los mira desde afuera. El protagonista es un genio trágico que recibe a la vez un don y la imposibilidad de ejercerlo, algo así como Borges cuando se queda ciego. Después la película se va por una deriva de crimen y violencia que no sé si le hace justicia a lo construido en la primera mitad pero que alcanza para  aterrizarla sin turbulencias.
+11.​ A /Tuner/ hoy mi cerebro la cataloga como el "Lado B" de /Behemoth!/, lo que resulta inconveniente porque aparece primero en esta lista y también inverosímil porque se estrenó (y yo la vi) antes. Digo Lado B porque visitamos el mismo mundo de músicos profesionales que en la otra pero acá desde la orilla, del lado de un afinador que lo mira todo desde afuera. El protagonista es un genio trágico que recibe a la vez un don y la imposibilidad de ejercerlo, algo así como Borges cuando se queda ciego. Después la película sigue una deriva de crimen y violencia que no sé si le hace justicia a lo construido en la primera mitad pero que alcanza para  aterrizarla sin turbulencias.
 
 #+BEGIN_EXPORT html
 <br/>
@@ -114,7 +114,7 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 <br/><br/>
 #+END_EXPORT
 
-9.​ Una de las ventajas de mi distanciamiento de las redes sociales es que estoy suficientemente conectado para enterarme de que una película existe y puede llegar a interesarme sin hacerme una idea concreta de qué esperar hasta que le doy play. Un caso extremo de esto fue el de /Backrooms/: no solo me pasaron desapercibidos el hype anticipatorio y el estreno (la vi meses después en casa) sino que ni tenía idea de los cortos del director ni del /creepypasta/ que originó el concepto. La estética me absorbió inmediatamente: primera persona de videojuego, personajes sonámbulos cruzando corredores anónimos, unos no-lugares salidos del sueño de David Lynch. Más allá del atractivo visual, algo no encajaba en el argumento; la clave está en el texto original, que leí después: /If you’re not careful and you noclip out of reality in the wrong areas you’ll end up in the Backrooms.../. Ese modesto párrafo me resulta a la vez poético y atroz, cargado de un potencial que se expande en muchas direcciones ---apenas una de las cuales es la película /Backrooms/. Hay algo fuera de lugar (pun intended) en esos personajes tratando de explicarse el mecanismo interno de un espacio imposible, en ese grupo de pseudocientíficos tratando de analizarlo y contenerlo, en esa pulsión estúpida por entender: el territorio de las pesadillas no será colonizado.
+9.​ Una de las ventajas de mi distanciamiento de las redes sociales es que estoy suficientemente conectado para enterarme de que una película existe y puede llegar a interesarme sin hacerme una idea concreta de qué esperar hasta que le doy play. Un caso extremo de esto fue el de /Backrooms/: no solo me pasaron desapercibidos el hype anticipatorio y el estreno (la vi meses después en casa) sino que ni sabía sobre los cortos del director ni el /creepypasta/ que originó el concepto. La estética me absorbió inmediatamente: primera persona a lo videojuego, personajes sonámbulos cruzando corredores anónimos, unos no-lugares salidos de un sueño de David Lynch. Más allá del atractivo visual, algo no encajaba en el argumento; la clave me llegó en el texto original, que leí después: /If you’re not careful and you noclip out of reality in the wrong areas you’ll end up in the Backrooms.../. Ese modesto párrafo me resulta a la vez poético y atroz, cargado de un potencial que se expande en muchas direcciones ---apenas una de las cuales es la película /Backrooms/. Hay algo fuera de lugar (pun intended) en esos personajes tratando de explicarse el mecanismo interno de un espacio imposible, en ese grupo de pseudocientíficos tratando de analizarlo y contenerlo, en esa pulsión estúpida por entender: el territorio de las pesadillas no será colonizado.
 
 #+BEGIN_EXPORT html
 <div class="text-center">
@@ -123,13 +123,13 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 <br/>
 #+END_EXPORT
 
-8.​ No me simpatiza ver a los yanquis frivolizar sobre sus golpes de estado, pero lo de Chile en /Wild Horse Nine/ es apenas una excusa para mandar a los protagonistas a la Isla de Pascuas, para ponerlos en movimiento y que John Malkovich haga su gracia. Un Malkovich que prácticamente repite su papel de /Burn After Reading/, el agente retirado de la CIA que amenaza con escribir sus memorias y desatar así una tormenta de caca sobre sus ex-empleadores. Quizás un poco más alegre, un poco más resignado en esta versión, pero eso se lo atribuyo a los años, a la morfina. Buena película /Burn After Reading/. Esta también.
+8.​ No me hace gracia ver a los yanquis frivolizar sobre sus golpes de estado, pero lo de Chile en /Wild Horse Nine/ es apenas una excusa: para mandar a los protagonistas a la Isla de Pascuas, para ponerlos en movimiento y que John Malkovich haga lo suyo. Un Malkovich que prácticamente repite su papel de /Burn After Reading/, el agente retirado de la CIA que, dictáfono en mano, amenaza con escribir sus memorias y desatar así una tormenta de caca sobre sus ex-empleadores. Quizás un poco más alegre, un poco más resignado en esta versión, pero eso se lo atribuyo a los años, a la morfina. Buena película /Burn After Reading/. Esta también.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-7.​ /Ray Gunn/ entró por la ventana en la lista, me enteré de ella en el anteúltimo episodio de [[https://youtu.be/sp9IJm3rIqA?t=2978][Por favor, rebobinar]] y la vi en Navidad, postrado en el sillón, recomponiéndome de una bronquitis. ¿Se convertirá en mi nueva película navideña? Como enfermo del cine noir soy parcial a cualquier cosa que junte tres o cuatro clichés del género, pero /Ray Gunn/ lo hace con buen gusto, respetando convenciones y sin exagerar las referencias fáciles. La estética retrofuturista le calza perfecto, un futuro más reminiscente de /Batman: la serie animada/ y los /Supersónicos/ que de /Blade Runner/; la música evoca menos al jazz del cine negro que al recuerdo que tenemos de él. Hay un aire a [[aerolito-multimedia][/Grim Fandango/]] en ese tráfico de influencias. Y aunque la historia no sea especialmente original ni conmovedora, al conjunto no le sobra nada: todo encaja perfecto, como en las buenas tramas de Pixar.
+7.​ /Ray Gunn/ entró por la ventana en la lista, me enteré de ella en el anteúltimo episodio de [[https://youtu.be/sp9IJm3rIqA?t=2978][Por favor, rebobinar]] y la vi en Navidad, postrado en el sillón, recomponiéndome de una bronquitis. ¿Se convertirá en mi nueva película navideña? Como enfermo del noir soy parcial a cualquier cosa que junte tres o cuatro clichés del género, pero /Ray Gunn/ lo hace con buen gusto, respetando convenciones y sin exagerar las referencias fáciles. La estética retrofuturista le calza perfecto, un futuro más reminiscente de /Batman: la serie animada/ y los /Supersónicos/ que de /Blade Runner/; la música evoca menos al jazz del cine negro que al recuerdo que tenemos de él. Hay un aire a [[aerolito-multimedia][/Grim Fandango/]] en ese tráfico de influencias. Y aunque la historia no sea especialmente original ni conmovedora, al conjunto no le sobra nada: todo encaja felizmente, como en las buenas tramas de Pixar.
 
 #+BEGIN_EXPORT html
 <div class="text-center">
@@ -138,25 +138,25 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 <br/>
 #+END_EXPORT
 
-6.​ /Behemoth!/ comparte, con /The Invite/ y /White Horse Nine/, el raro mérito de que la conocí (y decidí ir a verla) por haber visto el tráiler a la espera de otra película. Raro mérito porque no es común, en 2026, enterarnos de algo en el cine antes de que en internet; y raro, también, para mí, porque es más probable que en 2026 un trálier me persuada de evitar una película que de ir a verla. Tal el caso de /Digger/ y /Paper Tiger/. El tráiler de /Behemoth!/ tenía la peculiaridad de mostrar una larga secuencia sin diálogos sobre un fondo de música dramática ---lo suficiente para saber que Pedro Pascal hace de músico y que le pasan cosas, sin explicar exactamente cuáles. Ya en la película nos enteramos de que Pascal hace de violonchelista y que trabaja grabando música cinematográfica. Lo mejor es cómo nos acerca a ese mundillo y la mejor manera en que lo hace es intercalando escenas de acción con escenas de grabación de música incidental ---es decir: vemos a Pedrito en apuros con música dramática, a la vez que a Pedrito y orquesta interpretando esa misma música dramática. La historia es un revuelto cronológico difícil de seguir, salvo que vayamos contándole las canas de la barba al protagonista, pero lo mismo funciona, como funcionaba el tráiler, porque el compás y el ritmo y la melodía son impecables, hasta la última nota.
+6.​ /Behemoth!/ comparte, con /The Invite/ y /White Horse Nine/, el raro mérito de que la conocí (y decidí ir a verla) por haber visto el tráiler a la espera de otra película. Raro mérito porque no es común, en 2026, enterarnos de algo en el cine antes que en internet; y raro, también, para mí, porque es más probable que en 2026 un trálier me persuada de evitar una película que de ir a verla. Tal el caso de /Digger/ y /Paper Tiger/. El tráiler de /Behemoth!/ tenía la peculiaridad de mostrar una larga secuencia sin diálogos sobre un fondo de música dramática ---lo suficiente para saber que Pedro Pascal hace de músico y que le pasan cosas, sin explicar exactamente cuáles. Ya en la película nos enteramos de que Pascal trabaja grabando música cinematográfica. Lo mejor es cómo nos acerca a ese mundillo y la mejor manera en que lo hace es intercalando escenas de acción con escenas de grabación de música incidental ---es decir: vemos a Pedrito en apuros con música dramática, seguido de Pedrito y orquesta interpretando la misma pieza. La historia es un revuelto cronológico difícil de seguir, salvo que vayamos contándole las canas de la barba al protagonista, pero lo mismo funciona, como funcionaba el tráiler, porque el compás y el ritmo y la melodía son impecables, hasta la nota final.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-5.​ A /The Invite/ fui esperando una comedia dramática con buen reparto ---Seth Rogen siempre me cayó simpático y a Olivia Wilde la seguimos desde Cemento (el Cemento de Olivia Wilde fue /The O.C./). Lo que encontré fue una comedia que me hizo reír más de lo normal, que era menos comedia que drama, un drama que me tocó más fibras de las que hubiese querido, con actuaciones más convincentes de las que les recuerdo a sus actores protagónicos. Mucho después escuché a Seba de Caro decir que esta es una obra maestra del manejo de la locación, por la versatilidad con la que se mueve en un espacio cerrado ---algo sobre lo que yo no podría opinar, pues soy de Boca, pero que elijo creer porque, hasta que lo escuché, ni había reparado en el hecho de que toda la película transcurre adentro de ese departamento. Compárese con el tufo a encierro que despide la vasta /Odisea/.
+5.​ A /The Invite/ fui esperando una comedia dramática con buen reparto ---Seth Rogen siempre me cayó simpático y a Olivia Wilde la seguimos desde Cemento (el Cemento de Olivia Wilde fue /The O.C./). Lo que encontré fue una comedia que me hizo reír más de lo normal, que era menos comedia que drama, un drama que me tocó más fibras de las que hubiese querido, las actuaciones más convincentes que les recuerdo a sus actores. Mucho después escuché a Seba de Caro decir que esta es una obra maestra de la puesta en escena, por la versatilidad con la que se mueve en un espacio cerrado ---algo sobre lo que yo no podría opinar, pues soy de Boca, pero que elijo creer porque, hasta que lo escuché, ni había reparado en el hecho de que toda la película transcurre adentro de ese departamento. Compárese con el tufo a encierro que despide la vasta /Odisea/.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-4.​ /The Drama/ es otra película a la que entré dichosamente flojo de papeles, sabiéndola una romcom con la piba de /Euphoria/ y el flaco de /Crepúsculo/ ---a una altura del año en que no me había terminado de anoticiar de que Robert Pattinson es aparentemente el nuevo DiCaprio. Encontré, en cambio, una especie de comedia negra que hace equilibrio entre el absurdo y la incorrección política, un argumento con ecos del casamiento de /Relatos Salvajes/. Me encontré, en fin, riéndome a carcajadas. Nunca pedí nada más que eso.
+4.​ /The Drama/ es otra película a la que entré dichosamente flojo de papeles, sabiéndola una romcom con la piba de /Euphoria/ y el flaco de /Crepúsculo/ ---a una altura del año en que no me había terminado de anoticiar de que Robert Pattinson es aparentemente el nuevo DiCaprio. Encontré, en cambio, una especie de comedia negra que hace equilibrio entre el absurdo y la incorrección política, un argumento con ecos del casamiento de /Relatos Salvajes/. Me encontré, en fin, riéndome a carcajadas. Nunca voy a pedir nada más que eso.
 
 #+BEGIN_EXPORT html
 <br/><br/>
 #+END_EXPORT
 
-3.​ /Marty Supreme/ hereda el ritmo frenético de /Uncut Gems/, del mismo director, pero, quizás por la temática deportiva o por la locación ---antes una minúscula joyería, ahora toda la ciudad y hasta el mundo--- o por su protagonista ---igualmente enfermo que el de /Uncut Gems/ pero cuya enfermedad son la arrogancia y el narcisismo en vez del juego---, se explica que el conjunto sea estimulante antes que opresivo. Un frenesí que me obliga a emparentarla también con /One Battle After Another/, apenas unos meses anterior, y a preguntarme si acaso esa superposición de trompadas a la mandíbula que las caracteriza no será la última forma que nos queda para contar, y que nos cuenten, una historia.
+3.​ /Marty Supreme/ hereda el ritmo frenético de /Uncut Gems/, del mismo director, pero, quizás por la temática deportiva o por la locación ---antes una minúscula joyería, ahora toda la ciudad y hasta el mundo--- o por su protagonista ---igualmente enfermo que el de /Uncut Gems/ pero cuya enfermedad son la arrogancia y el narcisismo en lugar del juego---, se explica que el conjunto sea estimulante antes que opresivo. Un frenesí que me obliga a emparentarla también con /One Battle After Another/, apenas unos meses anterior, y a preguntarme si acaso esa superposición de trompadas a la mandíbula que las caracteriza no será la última forma que nos queda para contar, y para que nos cuenten, una historia.
 
 #+BEGIN_EXPORT html
 <br/>
@@ -171,7 +171,7 @@ Algunas veces fui solo pero la mayoría en pareja; una rutina que empieza a la m
 <br/><br/>
 #+END_EXPORT
 
-1.​ ¿Qué es esto? ¿esto es real? Yo a este tipo lo vi en una serie, es un actor, esto tienen que ser ficción. ¿Es esto ficción? Pero entonces a esta mina, ¿de dónde la sacaron? ¿qué es esa caripela de /Kai's Power Goo/? ¿tiene algún tipo de enfermedad o es así? Pero entonces, ¿qué clase de casting hicieron? ¿por qué elegir a una actriz con esa mirada, con esa sonrisa perturbadora? No puede ser una actriz. Pero entonces, ¿hace de ella misma? ¿Quién es Elizabeth Holmes? ¿Es un caso real? ¿Qué es Theranos? ¿Esto pasó? Por lo tanto esto se basa en hechos reales pero, ¿qué es esto? ¿Ficción? ¿Documental? ¿No ficción? ¿Ficcionalización? ¿Mockumentary? ¿Reality? ¿Lavado de imagen? ¿Manipulación? Pero entonces, si de verdad están ahí, ¿cómo puede ser? ¿Cómo pueden grabar todo, todo el tiempo, en esa casita, y que luzca como una película? ¿Y cómo creer que estos diálogos son espontáneos? ¿Y qué clase de safari psiquiátrico es este? ¿Esta mina es una sociópata o una autista? ¿este chabón es o se hace? Y el novio, ¿es forro o pelotudo? ¿para qué le tengo que ver la chota? Y a Amanda Seyfried, ¿quién le dio vela en este entierro? ¿Esa serie existió? ¿Natan se coge a Amanda? ¿En la vida real? ¿En la ficción? ¿Se quiere coger a la convicta? ¿quiere que creamos que se la quiere coger? ¿que se la cogió? ¿Puede un autista amar a una psicópata? ¿Qué es lo que estoy viendo? ¿Qué carajos acabo de ver? No tengo idea pero es genial. Ponela de vuelta.
+1.​ ¿Qué es esto? ¿esto es real? Yo a este tipo lo vi en una serie, es un actor, esto debe ser ficción. ¿Es esto ficción? Pero entonces a esta mina, ¿de dónde la sacaron? ¿qué es esa caripela de /Kai's Power Goo/? ¿tiene algún tipo de enfermedad o es así? Pero entonces, ¿qué clase de casting hicieron? ¿por qué elegir a una actriz con esa mirada, con esa sonrisa perturbadora? No puede ser una actriz. Pero entonces, ¿hace de ella misma? ¿Quién es Elizabeth Holmes? ¿Es un caso real? ¿Qué es Theranos? ¿Esto pasó? Por lo tanto esto se basa en hechos reales pero, ¿qué es esto? ¿Ficción? ¿Documental? ¿No ficción? ¿Ficcionalización? ¿Mockumentary? ¿Reality? ¿Lavado de imagen? ¿Manipulación? Pero entonces, si de verdad están ahí, ¿cómo puede ser? ¿Cómo pueden grabar todo, todo el tiempo, en esa casita, y que luzca como una película? ¿Y cómo creer que estos diálogos sean espontáneos? ¿Y qué clase de safari psiquiátrico es este? ¿Esta mina es una sociópata o una autista? ¿este chabón es o se hace? Y el novio, ¿es forro o pelotudo? ¿para qué le tengo que ver la chota? Y a Amanda Seyfried, ¿quién le dio vela en este entierro? ¿La serie existió? ¿Natan se coge a Amanda? ¿En la vida real? ¿En la ficción? ¿Se quiere coger a la convicta? ¿quiere que creamos que se la quiere coger? ¿que se la cogió? ¿Puede un autista amar a una psicópata? ¿Qué es lo que estoy viendo? ¿Qué carajos acabo de ver? No tengo idea pero es genial. Hay que verla otra vez.
 
 #+BEGIN_EXPORT html
 <br/><br/>
