@@ -1,6 +1,6 @@
 ---
 title: Mi año en el cine
-date: 2026-12-29T10:29:10-03:00
+date: 2026-12-29T11:29:10-03:00
 layout: post
 lang: es
 tags: [cine]
