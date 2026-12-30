@@ -1,11 +1,10 @@
 {% assign posts_by_year = posts | group_by_exp:"post", "post.date | date: '%Y'" %}
 {% for year in posts_by_year %}
 {% unless skip_years or forloop.first%}
-<br/>
+<hr style="border-top-style: dashed"/>
 {% endunless %}
 {% for post in year.items %}
 <article class="post">
-
   <span class="date">
     {% if post.favorite %}
       <a href="/blog/favorites" style="text-decoration:none; color: goldenrod">∗</a>
