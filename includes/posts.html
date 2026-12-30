@@ -7,7 +7,7 @@
 <article class="post">
   <span class="date">
     {% if post.favorite %}
-      <a href="/blog/favorites" style="text-decoration:none; color: goldenrod">∗</a>
+      <a href="/blog/favorites" style="text-decoration:none; color: goldenrod" title="{% if post.lang =='es' %}favorito{%else%}favorite{%endif%}">∗</a>
     {% else %}
       <a style="text-decoration:none; visibility:hidden">∗</a>
     {% endif %}
